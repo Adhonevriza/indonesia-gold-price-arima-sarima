@@ -12,6 +12,12 @@ This project constructs and compares **ARIMA** and **Seasonal ARIMA (SARIMA)** m
 - **Variance Stabilization:** Box-Cox transformation (`λ = -0.9999`) applied to the training series.
 - **Differencing & Diagnostics:** Non-seasonal (`d = 1`) and seasonal (`d = 1, D = 1, s = 12`) differencing, Augmented Dickey-Fuller (ADF) tests, ACF/PACF inspection, within-family AIC model selection, parameter `z`-tests (`coeftest`), and Ljung-Box residual checks (`checkresiduals`).
 
+### Reference Workflow Diagrams
+- `docs/arima_methodology_flowchart.pdf` — General end-to-end ARIMA decision flowchart
+- `docs/sarima_methodology_flowchart.pdf` — General end-to-end SARIMA decision flowchart
+
+*Note: These flowcharts serve as a general Box-Jenkins reference framework (including residual normality checks and full-sample refitting for future forecasting), whereas this specific coursework report concludes at Phase 3 (out-of-sample validation).*
+
 ## Verified Results
 
 ### Selected Models & Diagnostics
