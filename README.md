@@ -50,6 +50,7 @@ indonesia-gold-price-arima-sarima/
 ├── scripts/
 │   └── gold_price_arima_sarima.R
 └── README.md
+```
 
 ## Data Availability
 The working spreadsheet is not committed to this repository. Monthly historical gold prices (IDR/Troy Ounce) are sourced from [exchange-rates.org](https://www.exchange-rates.org), and the 72-month vector used for reproducibility is documented inside `scripts/gold_price_arima_sarima.R`.
