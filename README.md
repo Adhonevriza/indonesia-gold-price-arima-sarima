@@ -42,16 +42,18 @@ This project constructs and compares **ARIMA** and **Seasonal ARIMA (SARIMA)** m
 ## Repository Structure
 ```text
 indonesia-gold-price-arima-sarima/
+├── docs/
+│   ├── arima_methodology_flowchart.pdf
+│   └── sarima_methodology_flowchart.pdf
 ├── report/
 │   └── indonesia_gold_price_arima_sarima_report.pdf
 ├── scripts/
 │   └── gold_price_arima_sarima.R
 └── README.md
-```
 
 ## Data Availability
 The working spreadsheet is not committed to this repository. Monthly historical gold prices (IDR/Troy Ounce) are sourced from [exchange-rates.org](https://www.exchange-rates.org), and the 72-month vector used for reproducibility is documented inside `scripts/gold_price_arima_sarima.R`.
 
 ## Team
-- **Evriza Ramadhan Maulana** — Statistics Undergraduate, Institut Teknologi Sepuluh Nopember (ITS)
-- **Fahriezal Azmi Shidqi Abdillah** — Statistics Undergraduate, Institut Teknologi Sepuluh Nopember (ITS)
+- **Evriza Ramadhan Maulana** — Statistics Undergraduate, Institut Teknologi Sepuluh Nopember (ITS) · [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana) · [GitHub](https://github.com/Adhonevriza)
+- **Fahriezal Azmi Shidqi Abdillah** — Statistics Undergraduate, Institut Teknologi Sepuluh Nopember (ITS) · [LinkedIn](https://www.linkedin.com/in/fahriezalazmi/) · [GitHub](https://github.com/azminaf)
